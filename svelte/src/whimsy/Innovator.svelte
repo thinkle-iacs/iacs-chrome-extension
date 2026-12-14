@@ -23,6 +23,21 @@
   const issues: InnovatorIssue[] = [
     {
       volume: 20,
+      issueNumber: 7,
+      driveUrl:
+        "https://drive.google.com/file/d/1GNfH5HkMZAhS2F8SjWe1llM6p-bBraKT/view",
+      youtubeUrl: "https://youtu.be/As2HYx1l3is",
+    },
+    {
+      volume: 20,
+      issueNumber: 6,
+      subtitle: "Sourdough",
+      driveUrl:
+        "https://drive.google.com/file/d/1uNc6ege7DxQ83yCWCLbBv-xsMvIo0hkO/view",
+      youtubeUrl: "https://youtu.be/3_87PBYe9BI",
+    },
+    {
+      volume: 20,
       issueNumber: 5,
       subtitle: "Student Hour and Staff Profile",
       driveUrl:
